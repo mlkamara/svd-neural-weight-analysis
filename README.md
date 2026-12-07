@@ -34,7 +34,7 @@ Running `svd_experiment.py` on a 2-layer MLP (`64 -> 64 -> 10`) trained on the U
 ## Quickstart
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/svd-neural-weight-analysis.git](https://github.com/YOUR_USERNAME/svd-neural-weight-analysis.git)
+git clone [https://github.com/mlkamara/svd-neural-weight-analysis.git](https://github.com/YOUR_USERNAME/svd-neural-weight-analysis.git)
 cd svd-neural-weight-analysis
 pip install -r requirements.txt
 python svd_experiment.py
