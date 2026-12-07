@@ -10,7 +10,7 @@ Using Singular Value Decomposition, any weight matrix $W$ factors into:
 
 $$W = U \Sigma V^T = \sum_{i=1}^{r} \sigma_i u_i v_i^T$$
 
-By the **Eckart–Young–Mirsky theorem**, the optimal rank-$k$ approximation $W_k$ minimizing the Frobenius norm $\|W - W_k\|_F$ is obtained by retaining only the top $k$ singular values:
+By the **Eckart–Young–Mirsky theorem**, the optimal rank- $k$ approximation $W_k$ minimizing the Frobenius norm $\|W - W_k\|_F$ is obtained by retaining only the top $k$ singular values:
 
 $$W_k = \sum_{i=1}^{k} \sigma_i u_i v_i^T$$
 
